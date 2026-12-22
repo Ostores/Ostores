@@ -1,38 +1,50 @@
-## Ostores
+<p align="center">
+  <img src="assets/banniere.webp" alt="Ostore" width="100%">
+</p>
 
-Développeur web et infrastructure.
+<h3 align="center">Dev · Rust, web, game &amp; modding Fabric</h3>
 
-### Stack
+<br>
 
-**Web**
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/web-sombre.svg"><img src="assets/web.svg" alt="Web" width="84" height="36"></picture>&nbsp;
+  <picture><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="36" height="36"></picture>&nbsp;
+  <picture><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vuejs/vuejs-original.svg" alt="Vue" title="Vue" width="36" height="36"></picture>&nbsp;
+  <picture><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nuxtjs/nuxtjs-original.svg" alt="Nuxt" title="Nuxt" width="36" height="36"></picture>&nbsp;
+  <picture><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" title="Tailwind CSS" width="36" height="36"></picture>&nbsp;
+  <picture><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" width="36" height="36"></picture>
+</p>
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?style=flat-square&logo=nuxt&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/code-sombre.svg"><img src="assets/code.svg" alt="Code" width="84" height="36"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/rust-sombre.svg"><img src="assets/rust.svg" alt="Rust" title="Rust" width="36" height="36"></picture>&nbsp;
+  <picture><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/java/java-original.svg" alt="Java" title="Java" width="36" height="36"></picture>&nbsp;
+  <picture><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/c/c-original.svg" alt="C" title="C" width="36" height="36"></picture>&nbsp;
+  <picture><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/electron/electron-original.svg" alt="Electron" title="Electron" width="36" height="36"></picture>&nbsp;
+  <picture><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" alt="Git" title="Git" width="36" height="36"></picture>
+</p>
 
-**Backend et données**
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/donnees-sombre.svg"><img src="assets/donnees.svg" alt="Données" width="84" height="36"></picture>&nbsp;
+  <picture><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="36" height="36"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/mysql-sombre.svg"><img src="assets/mysql.svg" alt="MySQL" title="MySQL" width="36" height="36"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/drizzle-sombre.svg"><img src="assets/drizzle.svg" alt="Drizzle" title="Drizzle" width="36" height="36"></picture>&nbsp;
+  <picture><img src="assets/vide.svg" alt="" width="36" height="36"></picture>&nbsp;
+  <picture><img src="assets/vide.svg" alt="" width="36" height="36"></picture>
+</p>
 
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
-![Drizzle](https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/infra-sombre.svg"><img src="assets/infra.svg" alt="Infra" width="84" height="36"></picture>&nbsp;
+  <picture><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="36" height="36"></picture>&nbsp;
+  <picture><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="36" height="36"></picture>&nbsp;
+  <picture><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nginx/nginx-original.svg" alt="Nginx" title="Nginx" width="36" height="36"></picture>&nbsp;
+  <picture><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/apache/apache-original.svg" alt="Apache" title="Apache" width="36" height="36"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/pterodactyl-sombre.svg"><img src="assets/pterodactyl.svg" alt="Pterodactyl" title="Pterodactyl" width="36" height="36"></picture>
+</p>
 
-**Systèmes**
+<br>
 
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Fabric](https://img.shields.io/badge/Fabric-DBD0B4?style=flat-square&logoColor=black)
-
-**Infrastructure**
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Apache](https://img.shields.io/badge/Apache-D22128?style=flat-square&logo=apache&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![Pterodactyl](https://img.shields.io/badge/Pterodactyl-10639F?style=flat-square&logo=pterodactyl&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-### Contact
-
-![Discord](https://img.shields.io/badge/Discord-Ostore-5865F2?style=flat-square&logo=discord&logoColor=white)
+<p align="center">
+  <picture><img src="assets/discord.svg" alt="Discord" title="Discord" width="28"></picture><br>
+  <b>Ostore</b> sur Discord
+</p>
